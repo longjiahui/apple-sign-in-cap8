@@ -1,0 +1,42 @@
+{
+  "files": [
+    "README.md"
+  ],
+  "imageSize": 100,
+  "commit": false,
+  "contributors": [
+    {
+      "login": "rdlabo",
+      "name": "Masahiko Sakakibara",
+      "avatar_url": "https://avatars1.githubusercontent.com/u/9690024?v=4",
+      "profile": "https://rdlabo.jp",
+      "contributions": [
+        "code"
+      ]
+    },
+    {
+      "login": "epicshaggy",
+      "name": "Pilito",
+      "avatar_url": "https://avatars0.githubusercontent.com/u/50883345?v=4",
+      "profile": "https://github.com/epicshaggy",
+      "contributions": [
+        "code"
+      ]
+    }
+    {
+      "login": "lcsoka",
+      "name": "Laszlo Csoka",
+      "avatar_url": https://avatars.githubusercontent.com/u/9068178?v=4",
+      "profile": "https://github.com/lcsoka",
+      "contributions": [
+        "code"
+      ]
+    },
+  ],
+  "contributorsPerLine": 7,
+  "projectName": "apple-sign-in",
+  "projectOwner": "capacitor-community",
+  "repoType": "github",
+  "repoHost": "https://github.com",
+  "skipCi": true
+}
